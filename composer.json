@@ -1,0 +1,31 @@
+{
+    "name": "dmytro-mironov-dev/test-avenda",
+    "description": "Document validation for a multi-tenant platform",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "ext-mbstring": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "DocumentValidation\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "DocumentValidation\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "8.1.0"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "demo": "@php examples/integration.php"
+    }
+}
